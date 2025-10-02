@@ -1,7 +1,7 @@
 # Rishi Patel | Security Operations Engineer
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat&logo=linkedin)](https://linkedin.com/in/yourprofile)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail)](mailto:your.email@example.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/rishi-patel-293517272/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail)](mailto:rishipatel201717@gmail.com)
 
 ## 👨‍💻 About Me
 
@@ -59,10 +59,6 @@ Enterprise-grade SOC implementation combining traditional SIEM with machine lear
 
 [View Project →](https://github.com/rishipatelsec/hybrid-anomaly-detection-soc)
 
-## 📊 GitHub Stats
-
-![Rishi's GitHub stats](https://github-readme-stats.vercel.app/api?username=rishipatelsec&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117)
-
 ## 🔧 Technologies
 
 ```text
@@ -77,9 +73,9 @@ AI/ML         ███████████████░░░░░  75%
 
 Open to opportunities in **Security Operations**, **Detection Engineering**, and **Threat Hunting** roles.
 
-- 💼 LinkedIn: [Connect with me](https://linkedin.com/in/yourprofile)
-- 📧 Email: your.email@example.com
-- 🌐 Portfolio: [Coming Soon]
+- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/rishi-patel-293517272/)
+- 📧 Email: rishipatel201717@gmail.com
+- 🌐 Portfolio: https://www.rishipatelsec.com/
 
 ---
 
